@@ -408,14 +408,8 @@ def bangun_listing(semua):
                                           kepala_tambahan='<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n' + ld_html,
                                           body_attr=f' data-halaman="listing" data-kode="{e(l["kode"])}"'))
         jalur_semua.append((jalur, l.get('diubah') or l.get('dibuat')))
-    # Posting ganda di Blogger (DPS-038 terbit dua kali): URL keduanya dipertahankan,
-    # kanonik menunjuk ke URL utama supaya tidak dianggap konten ganda.
-    ganda = {'/2026/05/sewa-toko-dps-038_02101024298.html': '/2026/05/sewa-toko-dps-038.html'}
-    for lama, utama in ganda.items():
-        p = os.path.join(AKAR, utama.lstrip('/'))
-        if os.path.exists(p):
-            s = open(p, encoding='utf-8').read().replace(f'<link rel="canonical" href="{DOMAIN}{utama}">', f'<link rel="canonical" href="{DOMAIN}{utama}">', 1)
-            tulis(lama.lstrip('/'), s)
+    # Nama berkas Blogger tertukar: dps-038.html = DPS-037 (Tonja), dps-038_02101024298.html = DPS-038
+    # (Pedungan). Keduanya listing BERBEDA; jangan pernah disalin satu ke yang lain.
     p = os.path.join(AKAR, 'properti', 'index.html')
     isi = open(p, encoding='utf-8').read()
     kelompok = {}
