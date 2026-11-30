@@ -10,7 +10,7 @@ export const WA_TAMPIL = 'Sewain.id';
 export const SOSMED = {
   instagram: { url: 'https://www.instagram.com/sewaintoko.id', nama: 'Instagram', akun: '@sewaintoko.id' },
   tiktok: { url: 'https://www.tiktok.com/@sewain.com', nama: 'TikTok', akun: '@sewain.com' },
-  facebook: { url: 'https://www.facebook.com/profile.php?id=122391479252232151', nama: 'Facebook', akun: 'Sewa Toko Bali-Nusra' },
+  facebook: { url: 'https://www.facebook.com/sewaintoko.id', nama: 'Facebook', akun: 'Sewa Toko Bali-Nusra' },
   whatsapp: { url: WA_LINK, nama: 'WhatsApp', akun: WA_TAMPIL },
 };
 
