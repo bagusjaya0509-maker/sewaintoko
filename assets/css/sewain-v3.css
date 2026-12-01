@@ -521,3 +521,17 @@ body.panel .wadah, body.panel > main.wadah { width: min(100% - 2 * var(--tepi), 
 .daftar-statis h2 { font-size: 20px; margin: 0 0 6px; }
 .daftar-statis h3 { font-size: 15px; margin: 18px 0 6px; color: var(--lumut); }
 .daftar-statis ul { margin: 0; padding-left: 18px; columns: 2 320px; column-gap: 32px; font-size: 14px; line-height: 1.7; }
+
+/* artikel: tabel, kutipan, terkait (1 Des 2026) */
+.tabel-artikel { overflow-x: auto; margin: 0 0 22px; border: 1px solid #E3DAD3; border-radius: 8px; }
+.artikel-isi .tabel-artikel table { display: table; margin: 0; width: 100%; min-width: 520px; font-size: 15px; line-height: 1.55; }
+.artikel-isi .tabel-artikel th { background: #F1EBE6; text-align: left; font-weight: 700; }
+.artikel-isi .tabel-artikel th, .artikel-isi .tabel-artikel td { border: 0; border-bottom: 1px solid #E9E1DB; padding: 10px 14px; vertical-align: top; }
+.artikel-isi .tabel-artikel tr:last-child td { border-bottom: 0; }
+.artikel-isi blockquote { margin: 0 0 22px; padding: 16px 20px; background: #F7F3EF; border-radius: 8px; }
+.artikel-isi blockquote p { margin: 0; }
+.artikel-isi h3 { font: 700 17px/1.4 var(--f-teks); margin: 24px 0 6px; }
+.catatan-artikel { font-size: 14px; color: #6B625C; border-top: 1px solid #E3DAD3; padding-top: 16px; margin-top: 30px !important; }
+.artikel-terkait { margin-top: 40px; }
+.artikel-terkait > h2 { font: 700 22px/1.3 var(--f-teks); margin: 0 0 16px; }
+.artikel-terkait .grid-artikel { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }

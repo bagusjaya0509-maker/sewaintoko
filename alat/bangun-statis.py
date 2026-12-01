@@ -61,7 +61,7 @@ def halaman(*, judul, deskripsi, kanonik, kedalaman, isi, kepala_tambahan='', bo
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 {kepala_tambahan}<link rel="stylesheet" href="{akar}assets/css/sewain.css?v=20261117d">
 <link rel="stylesheet" href="{akar}assets/css/sewain-v2.css?v=20261117d">
-<link rel="stylesheet" href="{akar}assets/css/sewain-v3.css?v=20261122b">
+<link rel="stylesheet" href="{akar}assets/css/sewain-v3.css?v=20261201a">
 </head>
 <body data-akar="{akar}"{body_attr}>
 
@@ -529,7 +529,7 @@ if __name__ == '__main__':
     if '--listing-saja' in sys.argv:
         a = json.load(open(os.path.join(AKAR, 'artikel', 'daftar.json'), encoding='utf-8'))['artikel']
     else:
-        a = bangun_artikel()
+        sys.exit('Artikel kini dibangun alat/artikel.py. Pakai: python alat/bangun-statis.py --listing-saja')
     print('artikel:', len(a))
     s = ambil_listing()
     l = bangun_listing(s)

@@ -1,52 +1,112 @@
 {
  "artikel": [
   {
-   "judul": "Cara Memilih Tempat Usaha Terbaik di Bali Agar Bisnis Tidak Sepi",
+   "judul": "Zonasi dan Batas Tinggi Bangunan di Bali Sebelum Beli Tanah",
+   "jalur": "/artikel/zonasi-dan-tinggi-bangunan-bali.html",
+   "tanggal": "2026-12-01",
+   "diubah": "2026-12-01",
+   "ringkas": "Batas 15 meter di Perda Bali 2/2023, kawasan tempat suci, sawah yang dilindungi, dan Perda Bali 4/2026. Cara memeriksa zona sebelum membayar uang muka tanah.",
+   "gambar": "assets/img/artikel/zonasi-dan-tinggi-bangunan-bali.webp",
+   "kelompok": "Beli"
+  },
+  {
+   "judul": "Harga Sewa Tanah per Are per Tahun di Bali dan Cara Menghitungnya",
+   "jalur": "/artikel/harga-sewa-tanah-per-are-bali.html",
+   "tanggal": "2026-12-01",
+   "diubah": "2026-12-01",
+   "ringkas": "Papan bertuliskan Rp15 juta bisa berarti Rp1,5 miliar. Arti are, cara menghitung total kontrak, hak sewa menurut UUPA, dan pajak sewa 10 persen.",
+   "gambar": "assets/img/artikel/harga-sewa-tanah-per-are-bali.webp",
+   "kelompok": "Sewa"
+  },
+  {
+   "judul": "Cara Cek Sertifikat Tanah Sebelum Membeli Rumah atau Tanah",
+   "jalur": "/artikel/cek-sertifikat-tanah-sebelum-beli.html",
+   "tanggal": "2026-12-01",
+   "diubah": "2026-12-01",
+   "ringkas": "Urutan memeriksa sertifikat, dari nama pemilik sampai pengecekan di kantor pertanahan, fungsi akta PPAT, dan nasib pipil atau girik setelah 2 Februari 2026.",
+   "gambar": "assets/img/artikel/cek-sertifikat-tanah-sebelum-beli.webp",
+   "kelompok": "Beli"
+  },
+  {
+   "judul": "Biaya dan Pajak Jual Beli Rumah di Bali Beserta Contoh Hitungan",
+   "jalur": "/artikel/biaya-dan-pajak-jual-beli-rumah.html",
+   "tanggal": "2026-12-01",
+   "diubah": "2026-12-01",
+   "ringkas": "PPh penjual 2,5 persen, BPHTB paling tinggi 5 persen, honorarium PPAT paling banyak 1 persen, biaya balik nama, dan PPN rumah baru, lengkap dengan contoh.",
+   "gambar": "assets/img/artikel/biaya-dan-pajak-jual-beli-rumah.webp",
+   "kelompok": "Beli"
+  },
+  {
+   "judul": "Beli Rumah Indent dengan KPR: Syarat PPJB dan Simulasi Cicilan",
+   "jalur": "/artikel/beli-rumah-indent-ppjb-dan-kpr.html",
+   "tanggal": "2026-12-01",
+   "diubah": "2026-12-01",
+   "ringkas": "Syarat PPJB menurut UU Perumahan, hak atas uang muka bila batal, dan simulasi cicilan rumah Rp650 juta saat bunga berubah dari 4,75 menjadi 11 persen.",
+   "gambar": "assets/img/artikel/beli-rumah-indent-ppjb-dan-kpr.webp",
+   "kelompok": "Beli"
+  },
+  {
+   "judul": "Beda SHM, HGB, Hak Pakai, dan Hak Sewa serta Risiko Nominee",
+   "jalur": "/artikel/beda-shm-hgb-hak-pakai-dan-nominee.html",
+   "tanggal": "2026-12-01",
+   "diubah": "2026-12-01",
+   "ringkas": "Siapa yang boleh memegang Hak Milik, HGB, Hak Pakai, dan hak sewa, berapa lama berlakunya, dan mengapa pinjam nama untuk memiliki tanah di Bali berbahaya.",
+   "gambar": "assets/img/artikel/beda-shm-hgb-hak-pakai-dan-nominee.webp",
+   "kelompok": "Beli"
+  },
+  {
+   "judul": "Cara Memilih Lokasi Usaha di Bali: Zona, Izin, dan Hitungan",
    "jalur": "/2026/06/cara-memilih-tempat-usaha-terbaik-di.html",
    "tanggal": "2026-06-03",
-   "diubah": "2026-06-03",
-   "ringkas": "Bali menjadi salah satu daerah dengan pertumbuhan bisnis yang cukup cepat dalam beberapa tahun terakhir. Tidak hanya sektor pariwisata, berbagai usaha…",
-   "gambar": "assets/img/artikel/cara-memilih-tempat-usaha-terbaik-di.webp"
+   "diubah": "2026-12-01",
+   "ringkas": "Urutan memeriksa lokasi usaha di Bali, mulai dari zona dan KKPR, PBG dan SLF, listrik dan air, sampai menghitung jumlah orang yang lewat.",
+   "gambar": "assets/img/artikel/cara-memilih-tempat-usaha-terbaik-di.webp",
+   "kelompok": "Usaha"
   },
   {
-   "judul": "Bisnis yang Diprediksi Ramai di 2026",
+   "judul": "Usaha yang Berpeluang di Bali 2026 Menurut Data BPS dan BI",
    "jalur": "/2026/05/bisnis-yang-diprediksi-ramai-di-2026.html",
    "tanggal": "2026-05-24",
-   "diubah": "2026-05-24",
-   "ringkas": "Tahun 2026 diperkirakan menjadi periode yang menarik bagi dunia usaha di Indonesia. Setelah beberapa tahun terakhir bisnis mengalami perubahan besar…",
-   "gambar": "assets/img/artikel/bisnis-yang-diprediksi-ramai-di-2026.webp"
+   "diubah": "2026-12-01",
+   "ringkas": "Ekonomi Bali tumbuh 5,85 persen pada triwulan III 2026, tetapi sektornya bergerak tidak sama. Cara membaca datanya dan menghubungkannya dengan pilihan toko.",
+   "gambar": "assets/img/artikel/bisnis-yang-diprediksi-ramai-di-2026.webp",
+   "kelompok": "Usaha"
   },
   {
-   "judul": "Kenapa Banyak Orang Rugi Kontrak Properti ?",
-   "jalur": "/2026/05/artikel-demo-4-cara-milih-properti-yang.html",
-   "tanggal": "2026-05-14",
-   "diubah": "2026-05-15",
-   "ringkas": "Kontrak properti sering dianggap hanya sebagai proses administratif biasa sebelum seseorang menempati rumah, toko, ruko, atau bangunan tertentu. Banyak…",
-   "gambar": "assets/img/artikel/artikel-demo-4-cara-milih-properti-yang.webp"
-  },
-  {
-   "judul": "Isi Perjanjian Sewa Properti Yang Harus Ada",
+   "judul": "Isi Perjanjian Sewa Toko, Ruko, dan Rumah yang Perlu Ada",
    "jalur": "/2026/05/artikel-demo-3.html",
    "tanggal": "2026-05-14",
-   "diubah": "2026-05-15",
-   "ringkas": "Dalam praktik sewa menyewa rumah, banyak orang hanya fokus pada harga sewa, lokasi, dan jangka waktu kontrak. Padahal, ada banyak isi penting dalam…",
-   "gambar": "assets/img/artikel/artikel-demo-3.webp"
+   "diubah": "2026-12-01",
+   "ringkas": "Empat belas hal yang perlu tertulis dalam perjanjian sewa, aturan KUHPerdata yang berlaku bila tidak ditulis, dan contoh kalimat pasalnya.",
+   "gambar": "assets/img/artikel/artikel-demo-3.webp",
+   "kelompok": "Sewa"
   },
   {
-   "judul": "Seni Negosiasi Harga Sewa Properti Agar Tidak Rugi",
-   "jalur": "/2026/05/artikel-demo-2.html",
-   "tanggal": "2026-05-11",
-   "diubah": "2026-05-15",
-   "ringkas": "Tips Nego Harga Sewa Properti Agar Tidak Rugi Negosiasi harga sewa properti sering dianggap sekadar proses tawar-menawar biasa. Padahal dalam praktiknya,…",
-   "gambar": "assets/img/artikel/artikel-demo-2.webp"
+   "judul": "Tujuh Sebab Penyewa Rugi dalam Kontrak Properti",
+   "jalur": "/2026/05/artikel-demo-4-cara-milih-properti-yang.html",
+   "tanggal": "2026-05-14",
+   "diubah": "2026-12-01",
+   "ringkas": "Bangunan dijual, pemilik meninggal, uang muka hangus, atap bocor, sampai izin usaha ditolak. Apa kata undang-undang dan apa yang harus dilakukan.",
+   "gambar": "assets/img/artikel/artikel-demo-4-cara-milih-properti-yang.webp",
+   "kelompok": "Sewa"
   },
   {
-   "judul": "Risiko Menyewa Properti Tanpa Perjanjian Tertulis",
+   "judul": "Risiko Menyewa Toko atau Rumah Tanpa Perjanjian Tertulis",
    "jalur": "/2026/05/artikel-blog-demo.html",
    "tanggal": "2026-05-11",
-   "diubah": "2026-05-15",
-   "ringkas": "Dalam praktik sehari-hari, masih banyak transaksi sewa rumah, toko, maupun ruko yang dilakukan tanpa perjanjian tertulis. Sebagian orang merasa cukup aman…",
-   "gambar": "assets/img/artikel/artikel-blog-demo.webp"
+   "diubah": "2026-12-01",
+   "ringkas": "Sewa lisan tetap sah, tetapi aturan berakhirnya berbeda dan sulit dibuktikan. Penjelasan Pasal 1320, 1570, 1571, dan 1573 KUHPerdata beserta langkah pengamanannya.",
+   "gambar": "assets/img/artikel/artikel-blog-demo.webp",
+   "kelompok": "Sewa"
+  },
+  {
+   "judul": "Cara Menawar Harga Sewa Toko di Bali dengan Data",
+   "jalur": "/2026/05/artikel-demo-2.html",
+   "tanggal": "2026-05-11",
+   "diubah": "2026-12-01",
+   "ringkas": "Harga per meter persegi dari 14 toko yang dipasarkan Sewain di Bali, cara menghitung harga wajar, pajak sewa 10 persen, dan susunan penawaran yang bisa dipakai.",
+   "gambar": "assets/img/artikel/artikel-demo-2.webp",
+   "kelompok": "Sewa"
   }
  ]
 }
