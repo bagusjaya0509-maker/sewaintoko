@@ -61,7 +61,7 @@ def halaman(*, judul, deskripsi, kanonik, kedalaman, isi, kepala_tambahan='', bo
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 {kepala_tambahan}<link rel="stylesheet" href="{akar}assets/css/sewain.css?v=20261117d">
 <link rel="stylesheet" href="{akar}assets/css/sewain-v2.css?v=20261117d">
-<link rel="stylesheet" href="{akar}assets/css/sewain-v3.css?v=20261201a">
+<link rel="stylesheet" href="{akar}assets/css/sewain-v3.css?v=20261201b">
 </head>
 <body data-akar="{akar}"{body_attr}>
 

@@ -535,3 +535,6 @@ body.panel .wadah, body.panel > main.wadah { width: min(100% - 2 * var(--tepi), 
 .artikel-terkait { margin-top: 40px; }
 .artikel-terkait > h2 { font: 700 22px/1.3 var(--f-teks); margin: 0 0 16px; }
 .artikel-terkait .grid-artikel { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+.artikel img.sampul-artikel { height: auto; aspect-ratio: 16 / 9; }
+.kartu-artikel figure { aspect-ratio: 16 / 9; }
+.kartu-artikel figure img { height: 100%; }
